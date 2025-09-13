@@ -12,7 +12,7 @@ Other than core Godot pieces, there are two systems working on Adventure Mode (a
 It is intended for this system to grow to have features such as automatic booting of items already on a bone if something else is equipped in their stead, or runtime mesh merging to keep the number of skinned meshes low. Combining the meshes and materials. Ideally, It would support some kind of suppression system as well, such as shrinking in a garment that is meant to be underneath another type of layer. A shirt under armor for example, or that armor under a robe. Similar to Morrowind. 
 
 ===Modular Mobility===
-[[Modular Mobility]] is the primary component of Adventure Mode. It combines and controls the animation of 3D characters, and establishes some sort of format to create interchangeable modular components. 
+[[Modular Mobility]] is the primary character movement component of Adventure Mode. It combines and controls the animation of 3D characters, and establishes some sort of format to create interchangeable modular components. 
 However, though it works well, it is incredibly janky, and will change significantly as it is improved. Hopefully it also eventually grows to encompass a few more features, such as riding a horse. 
 
 ==Contributing== 
