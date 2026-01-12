@@ -5,6 +5,9 @@ Blender files are binary data, which makes them difficult for GitHub to track th
 [[MannyQuinn v0.5|https://www.eastereggproductions.com/resources/MannyQuinn/manny_quinn_v0.5.blend]]
 These files were created with Blender [[version 4.5.3 LTS|https://www.blender.org/download/lts/]], and are best modified with them. 
 
+===Animation Sets===
+It is recommended to use individual blend files for each group of animations you make, keeping them in organized sets, with one blend file, and thus one exported GLTF file being one animation library. To prevent duplicate data, and also have changes to your armature reflected in other files, it is recommended to have your animation file not have a whole copy of MannyQuinn, but rather [[link the collection|https://docs.blender.org/manual/en/4.5/files/linked_libraries/link_append.html]] in the main MannyQuinn file. That way if you add additional constraints or inverse kinematics, it will be reflected across all of your files. 
+
 ==Structure==
 <img width="1083" height="780" alt="image" src="https://github.com/user-attachments/assets/e060d776-47dc-4108-8f3c-d1f762c254a1" />
 MQ is anatomically proportional, and comes with some simple additional bones beyond the normal ones. In the file, selecting the armature (skeleton) and entering edit more (crtl + tab) will allow you to pose the armature. In this mode, inverse kinematic bones are set to be blue on the left, and red on the right. Additional prop bones are present as well, these are where held items would be, and are for things like throwing a spear, or an animation to switch to a reverse grip on a sword. 
