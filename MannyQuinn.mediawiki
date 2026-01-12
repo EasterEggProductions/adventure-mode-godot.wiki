@@ -1,0 +1,26 @@
+MannyQuinn is a character created in Blender for use with the [[Dress Up]] and [[ModularMobility]] systems. It consists of a standarized humanoid skeleton, skinned meshes, and a few props, along with a few animation sets. 
+
+==How to use==
+Blender files are binary data, which makes them difficult for GitHub to track them efficiently. So you will need to download the files from the Easter Egg Productions website
+[[MannyQuinn v0.5|https://www.eastereggproductions.com/resources/MannyQuinn/manny_quinn_v0.5.blend]]
+These files were created with Blender [[version 4.5.3 LTS|https://www.blender.org/download/lts/]], and are best modified with them. 
+
+==Structure==
+<img width="1083" height="780" alt="image" src="https://github.com/user-attachments/assets/e060d776-47dc-4108-8f3c-d1f762c254a1" />
+MQ is anatomically proportional, and comes with some simple additional bones beyond the normal ones. In the file, selecting the armature (skeleton) and entering edit more (crtl + tab) will allow you to pose the armature. In this mode, inverse kinematic bones are set to be blue on the left, and red on the right. Additional prop bones are present as well, these are where held items would be, and are for things like throwing a spear, or an animation to switch to a reverse grip on a sword. 
+
+==The Ground==
+The ground in the Blender file is not meant to be exported with the armature, but is a series of concentric circles for reference. 
+<img width="1472" height="771" alt="image" src="https://github.com/user-attachments/assets/e23e2945-685c-4377-bbe1-f410cc455342" />
+The rings when taken as a speed of meters per second, form a standard ladder of reasonable movement speeds.
+* 1m - Just a standard 1 meter radius circle, for reference. This is about the size of a standard tabletop gaming 'square' 
+* 1.5m - 1.5 meters per second or 3.355 MPH is slightly above a standard human walking pace. 
+* 3m - 3 m/s is 6.7 mph, a fast jogging pace. 
+* 6m - 6 m/s is 13.4 mph, slightly below the average human sprinting speed.
+* 12m - 12 m/s is 26.84 mph, just below Usain Bolt's top speed of 27.33 mph. 
+These rings when taken as speed are slightly off of exact human values, but form a good and regular structure with round numbers, allowing simple code to modify their speed with tweaks to animation speed.
+
+
+==Exporting Your Items==
+To export for use with Adventure Mode, select the items you wish to export, and the armature, then select File->Export->GLTF 2.0. You will need to select the export options of 'Include->Selected Objects' and 'Data->Armature->Export Deformation Bones Only'
+<img width="467" height="776" alt="image" src="https://github.com/user-attachments/assets/c3dc3f66-0979-4606-a173-4c347985c77b" />
