@@ -15,6 +15,19 @@ It is intended for this system to grow to have features such as automatic bootin
 [[Modular Mobility]] is the primary character movement component of Adventure Mode. It combines and controls the animation of 3D characters, and establishes some sort of format to create interchangeable modular components. 
 However, though it works well, it is incredibly janky, and will change significantly as it is improved. Hopefully it also eventually grows to encompass a few more features, such as riding a horse. 
 
+===Dungeon Tools===
+A system for managing world scenes, or 'levels' along with managing their state for synchronization, saving, loading, and resetting. 
+
+===Multiplayer===
+Currently a prototype join code is in the code. Multiplayer is basic and uses Godot's built in multiplayer tools. 
+
+==Secondary Components==
+In the course of making a highly functional demo, some pieces are not categorized so neatly, but are still important to the experience. 
+
+* [[Armament]]
+* [[InventoryItem]]
+* [[Harvestable]]
+
 ==Contributing== 
 Contributions are welcome, so long as they are released under compatible licenses. There are some general guidelines on artistic contributions as well, to hopefully keep the template project visually coherent. 
 
@@ -28,7 +41,7 @@ Meshes should be low poly. Hero meshes under 2,000, common enemies under 500. It
 Keep textures as small as possible, as not to bloat the repo with binary data. Git cannot track binary files such as png or jpg files very well, so every time there is a change it keeps a whole copy. As such, using small 32x32 textures, or procedural ones such as gradients or noise is preferable, as git can track those much better.
 
 ====Animations====
-Animations for the MannyQuinn (MQ) skeleton armature are all made in blender. Reference files for these will all be made available later. Two additional bones for items held are included. This was to prevent Dress Up accessories from needing two offsets for the right and left hand, but has the side effect of neat little tossing animations being possible, or attacks with an item switching hands, like spear twirling.
+Animations for the [[MannyQuinn]] (MQ) skeleton armature are all made in blender. Reference files for these will all be made available later. Two additional bones for items held are included. This was to prevent Dress Up accessories from needing two offsets for the right and left hand, but has the side effect of neat little tossing animations being possible, or attacks with an item switching hands, like spear twirling.
 
 Certain attacks follow a combat tempo, with defined wind up, strike, and recovery periods. Those are not hard coded and can be tweaked by animators. 
 
