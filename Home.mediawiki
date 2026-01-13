@@ -1,4 +1,5 @@
-Welcome to the adventure-mode-godot wiki!
+Welcome to Adventure Mode!
+
 Information on the various components of the project, along with how to use or extend them, will be here. Along with other best practices information. 
 
 ==Primary Objective==
