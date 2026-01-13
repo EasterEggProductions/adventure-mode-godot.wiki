@@ -1,7 +1,7 @@
 MannyQuinn is a character created in Blender for use with the [[Dress Up]] and [[Modular Mobility]] systems. It consists of a standarized humanoid skeleton, skinned meshes, and a few props, along with a few animation sets. 
 
 ==How to use==
-Blender files are binary data, which makes them difficult for GitHub to track them efficiently. So you will need to download the files from the Easter Egg Productions website
+Blender files are binary data, which makes them difficult for GitHub to track efficiently. So you will need to download the files from the Easter Egg Productions website
 [[MannyQuinn v0.5|https://www.eastereggproductions.com/resources/MannyQuinn/manny_quinn_v0.5.blend]]
 These files were created with Blender [[version 4.5.3 LTS|https://www.blender.org/download/lts/]], and are best modified with them. 
 
