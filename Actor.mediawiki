@@ -1,7 +1,7 @@
 Actor is a core class in Adventure Mode. It performs the operation of stitching together the animation trees of the [[Modular Mobility]] system, updating and applying the [[Dress Up]] items, contains an example [[Character]] class, acts as an input abstraction layer, performs input buffering, and works to synchronize itself across multiplayer instances. 
 
 ==Overview==
-Actor extends [[docs.godotengine.org/en/stable/classes/class_characterbody3d.html|CharacterBody3D]], and as such inherits it's functionality, such as move_and_slide, which is used for movement. 
+Actor extends [[CharacterBody3D|https://docs.godotengine.org/en/stable/classes/class_characterbody3d.html]], and as such inherits it's functionality, such as move_and_slide, which is used for movement. 
 
 ===Movement Packages===
 These are the [[Movement Package|movement packages]] that this Actor will use, generally in order of priority, with 0 being a default one to use if no others are taking control. 
