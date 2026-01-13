@@ -1,7 +1,7 @@
 This was created to encapsulate animation sets and their animation control systems, such as a [[AnimationNodeStateMachine|https://docs.godotengine.org/en/stable/classes/class_animationnodestatemachine.html#class-animationnodestatemachine]] and [[AnimationNodeBlendTree|https://docs.godotengine.org/en/stable/classes/class_animationnodeblendtree.html#class-animationnodeblendtree]] into modular elements that can be mixed and matched, even at runtime. 
 
 ==Overarching Concept==
-Consider you have made a character that can walk on land, but now you want it to be able to swim. Your existing animation controller and tree would need to be modified with various transitions. Instead with Modular Mobility the functionality of normal walking is encapsulated within a MovementPackage, and this package can simply be added onto the [[Actor's|Actor]] list of movement packages to add it's functionality to the actor. 
+Consider you have made a character that can walk on land, but now you want it to be able to swim. Your existing animation controller and tree would need to be modified with various transitions. Instead with Modular Mobility the functionality of normal walking is encapsulated within a MovementPackage, and this package can simply be added onto the [[Actor|Actor's]] list of movement packages to add it's functionality to the actor. 
 
 Once it is understood how to create new MovementPackages, they can be created rather quickly. And once created their modular nature allows them to be individually modified, tweaked, or even packaged as a tradeable asset for use with a compatible Skeleton3D. 
 
