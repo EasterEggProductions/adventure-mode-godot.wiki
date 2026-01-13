@@ -26,4 +26,5 @@ These rings when taken as speed are slightly off of exact human values, but form
 
 ==Exporting Your Items==
 To export for use with Adventure Mode, select the items you wish to export, and the armature, then select File->Export->GLTF 2.0. You will need to select the export options of 'Include->Selected Objects' and 'Data->Armature->Export Deformation Bones Only'
+
 <img width="467" height="776" alt="image" src="https://github.com/user-attachments/assets/c3dc3f66-0979-4606-a173-4c347985c77b" />
