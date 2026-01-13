@@ -8,9 +8,11 @@ Once it is understood how to create new MovementPackages, they can be created ra
 For example, here we have a simple skeleton enemy, capable of walking and swimming.
 
 <img width="483" height="343" alt="image" src="https://github.com/user-attachments/assets/d84a7069-1134-4719-acd8-77c1a8e962f2" />
+
 And by adding additional elements, it can now climb walls, and glide.
 
 <img width="497" height="413" alt="image" src="https://github.com/user-attachments/assets/ca598f50-3714-4203-aa49-4b38fc618103" />
+
 Note that none of these packages allow the skeleton to attack. Instead, a separate MovementPackage is added at runtime that contains the moveset for whatever weapon is equipped. In this way, additional mobility items could be created as well, linking the ability to climb to equippable climbing claws, or gliding to a glider item. 
 
 ==Key Components==
