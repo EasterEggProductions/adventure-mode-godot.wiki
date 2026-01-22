@@ -21,4 +21,4 @@ Note that none of these packages allow the skeleton to attack. Instead, a separa
 Actors link movement packages together, move around the world, and implement the [[Dress Up]] system for their appearance. They have a virtualized input compatibility layer, with vectors for desired movement, turn, animation keys, input buffering, and more. 
 
 ===Movement Packages===
-[[Movement Packages|MovementPackage]] gather together the animation root nodes for controlling animations, the library, and enter and exit functionality.
+[[Movement Package|Movement Packages]] gather together the animation root nodes for controlling animations, the library, and enter and exit functionality.
