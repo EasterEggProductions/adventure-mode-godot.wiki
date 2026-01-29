@@ -1,10 +1,10 @@
-MovementPackage is a resource that is to be treated as an abstract class, and extended into the usable movement packages. Note that this and resources that extend it are classes, and you will need to make instances of them in the editor. This point is expanded upon in the mvpk_combat section. 
+MovementPackage is a [[resource|https://docs.godotengine.org/en/stable/classes/class_resource.html#description]] that is to be treated as an [[abstract class|https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html#abstract-classes-and-methods]], and extended into the usable movement packages. Note that this and resources that extend it are classes, and you will need to make instances of them in the editor. This point is expanded upon in the mvpk_combat section. 
 
 ==Structure==
 This resource has 3 properties:
 * Name - a descriptive name of the package.
 * anim_tree - A reference to the root animation tree that is used for this package.
-* anim_library - A reference to the animation library that this movement package is to use. This is not actually used at this time, and will likely be replaced with a more robust dependency system. The intent here is for the movement package to be able to make sure the required animations are on the Actor it is applied to.
+* anim_library - A reference to the animation library that this movement package is to use. This is not actually used at this time, and will likely be replaced with a more robust dependency system. The intent here is for the movement package to be able to make sure the required animations are on the [[Actor]] it is applied to.
 And 4 methods:
 * pack_type - This can be overridden to allow for various special checks. This was done because Godot does not support checking custom class names. 
 * transfer_situation_check - Every frame the actor iterates through every package it has, passing itself in as _thrall, and this function returns a boolean, true if this package should take control, and false otherwise. 
