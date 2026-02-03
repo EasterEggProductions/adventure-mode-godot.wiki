@@ -1,8 +1,8 @@
-The menu system uses the [[Control|https://docs.godotengine.org/en/stable/classes/class_control.html]] node system to create a sequence of menu panels. The system automatically fades between the menus, or plays their animations for opening or closing. It can also specify a back button that can also close the game, and a button to apply focus to, allowing use by controllers. 
+The menu system uses the [[Control|https://docs.godotengine.org/en/stable/classes/class_control.html]] node system to create a sequence of menu panels. The system automatically fades between the menus, or plays their animations for opening or closing. It can also specify a back button that can close the game, and a button to apply focus to, allowing use by controllers. 
 
-==Baisc Functionality==
+==Basic Functionality==
 
-Menus are created as a linear hierarchy. One menu has the function "open_submenu(submenu : PackedScene)" that opens a new menu. The PackedScene needs to be a control type that extends menu. When this function is called, the transition animations play, and the parent menu pauses and hides itself. The new submenu is not actually a child to the previous menu, but rather a sibbling. See the image for this relationship. In the menus, the properties "parent_menu" and "child_menu" are the actual menu relationship and not the scene tree one. 
+Menus are created as a linear hierarchy. One menu has the function "open_submenu(submenu : PackedScene)" that opens a new menu. The PackedScene needs to be a control type that extends menu. When this function is called, the transition animations play, and the parent menu pauses and hides itself. The new submenu is not actually a child to the previous menu, but rather a sibling. See the image for this relationship. In the menus, the properties "parent_menu" and "child_menu" are the actual menu relationship and not the scene tree one. 
 
 <img width="353" height="227" alt="image" src="https://github.com/user-attachments/assets/0f6e20be-bffe-4a1c-882e-04c1da027925" />
 
