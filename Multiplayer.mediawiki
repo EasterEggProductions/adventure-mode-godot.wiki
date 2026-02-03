@@ -4,5 +4,17 @@ placeholder
 ==Join Codes==
 
 ==UPNP==
+When hosting a multiplayer session the game uses UPNP ([[Universal Plug and Play|https://en.wikipedia.org/wiki/Universal_Plug_and_Play]]), to automatically configure port forwarding on a selected port within the range 33900-33999. This is done by temporarily attempting to bind an [[ENetMultiplayerPeer|https://docs.godotengine.org/en/stable/classes/class_enetmultiplayerpeer.html]] server to each port until a free port is found. This enables other players to join the hosts session without requiring manual router configuration, bypassing common NAT restrictions on consumer routers making the hosts game reachable as long as the host session is valid.
+
+Once a valid port within range is selected the application:
+
+* Discovers any local network UPNP-capable devices using [[upnp.discover()|https://docs.godotengine.org/en/stable/classes/class_upnp.html#class-upnp-method-discover]]
+* Retrieves and validates the network gateway via [[upnp.get_gateway()|https://docs.godotengine.org/en/stable/classes/class_upnp.html#class-upnp-method-get-gateway]]
+* Requests external port mappings for both TCP and UDP protocols using [[upnp.add_port_mapping()|https://docs.godotengine.org/en/stable/classes/class_upnp.html#class-upnp-method-add-port-mapping]]
+
+UPNP methods are handled via Godot's built-in [[UPNP class|https://docs.godotengine.org/en/stable/classes/class_upnp.html]] and only run once the "Host" menu option is selected in the main menu, a separate thread is created as to not block the main game loop while setup for UPNP operations are being completed. If UPNP setup fails it currently is logged in stdout and hosting continues allowing LAN connections. A currently unused method _exit_tree() exists to remove any created UDP or TCP mappings and cleanly shuts down the UPNP thread if active.
+
+Note:
+Some routers do not support or have UPNP enabled by default. Many public networks, mobile hotspots, and other networks may block UPNP.
 
 ==Steam & ENET==
