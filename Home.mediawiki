@@ -17,7 +17,7 @@ It is intended for this system to grow to have features such as automatic bootin
 However, though it works well, it is incredibly janky, and will change significantly as it is improved. Hopefully it also eventually grows to encompass a few more features, such as riding a horse. 
 
 ===Dungeon Tools===
-There are three primary components to the dungeon tools module. The first is a system for managing world scenes, or 'levels' along with managing their state for multiplayer synchronization, saving, loading, and resetting. The second is a set of prefab objects (keys, doors, switches, etc.) that the user may construct dungeon levels with. These objects can be connected together within the Godot editor to achieve whatever interaction the user desires. The third and final component is the dungeon tools Godot plugin, which allows the user to visually see the relationships between different objects.
+There are three primary components within [[Dungeon Tools]]. The first is a system for managing world scenes, or 'levels' along with managing their state for multiplayer synchronization, saving, loading, and resetting. The second is a set of prefab objects (keys, doors, switches, etc.) that the user may construct dungeon levels with. These objects can be connected together within the Godot editor to achieve whatever interaction the user desires. The third and final component is the dungeon tools Godot plugin, which allows the user to visually see the relationships between different objects.
 
 ===Multiplayer===
 Currently a prototype join code is in the code. Multiplayer is basic and uses Godot's built in multiplayer tools. 
