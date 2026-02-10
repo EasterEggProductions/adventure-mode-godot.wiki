@@ -26,4 +26,6 @@ If no ports are available within the range, the hosting fails gracefully and ret
 
 This approach improves reliability by ensuring the server only starts on a valid and unused port. It also integrates cleanly with other session features by guaranteeing that a usable port is selected before any additional networking setup occurs. 
 
-==Steam & ENET==
+==Steam & ENet==
+The MultiplayerManager.gd script includes handling for switching between the ENet and Steam network API. By default, Godot's high-level multiplayer has an existing implementation for the ENet API, but also allows plugins for systems outside of what Godot offers. The "network mode" is set as an enum (named network_mode) within the MultiplayerManager.gd script. Users can navigate to this variable and switch between "Steam" and "ENet". Host and client handling later check the enum and instantiate the MultiplayerPeer object accordingly.
+
