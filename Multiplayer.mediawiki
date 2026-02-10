@@ -17,4 +17,13 @@ UPNP methods are handled via Godot's built-in [[UPNP class|https://docs.godoteng
 Note:
 Some routers do not support or have UPNP enabled by default. Many public networks, mobile hotspots, and other networks may block UPNP.
 
+==Automatic Port Scanning & Selection==
+When a player is hosting a multiplayer session, Adventure Mode now automatically selects an available port instead of relying on a single hard-coded value. Previously, hosting would often fail if the static port was already in use resulting in having unreliable session creation.
+
+To address this, the game scans a predefined port range 33900-33999, when the Host option is selected. For each port in the range, the system attempts to bind to an [[ENetMultiplayerPeer|https://docs.godotengine.org/en/stable/classes/class_enetmultiplayerpeer.html]] server temporarily. If the bind succeeds, the port is confirmed as available and is immediately released. The first available port found becomes the hosting port for the session. 
+
+If no ports are available within the range, the hosting fails gracefully and returns the player to the server menu and no multiplayer session is created.
+
+This approach improves reliability by ensuring the server only starts on a valid and unused port. It also integrates cleanly with other session features by guaranteeing that a usable port is selected before any additional networking setup occurs. 
+
 ==Steam & ENET==
