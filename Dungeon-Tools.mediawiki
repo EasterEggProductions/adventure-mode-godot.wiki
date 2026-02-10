@@ -1,0 +1,9 @@
+Dungeon Tools is a system building dungeon levels, as well as managing the synchronization of dungeon-specific data between players. Levels are contained in a separate Godot scene from the overworld, and are linked together using doors with transition triggers.
+
+== Purpose ==
+
+== Dungeon Objects ==
+
+== The Editor Plugin ==
+
+== Goals for Dungeon Tools ==
