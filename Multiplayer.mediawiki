@@ -2,6 +2,11 @@
 placeholder
 
 ==Join Codes==
+Join Codes are a feature whereby the host can share a code that other players can use to join their game quickly. It is designed to be short and somewhat memorable, ideal for sharing in a chatroom or spoken aloud in a voice call.
+
+Join Codes are NOT unique or secure! The player's public IP & port (fetched from UPNP) is encoded directly into the join code so there is no reliance on a centralized service to federate join codes.
+
+To keep the length short (8 characters) the port of the connection encoded in the join code is truncated to 0-99, and the 339 prefix of the port is fixed.
 
 ==UPNP==
 When hosting a multiplayer session the game uses UPNP ([[Universal Plug and Play|https://en.wikipedia.org/wiki/Universal_Plug_and_Play]]), to automatically configure port forwarding on a selected port within the range 33900-33999. This is done by temporarily attempting to bind an [[ENetMultiplayerPeer|https://docs.godotengine.org/en/stable/classes/class_enetmultiplayerpeer.html]] server to each port until a free port is found. This enables other players to join the hosts session without requiring manual router configuration, bypassing common NAT restrictions on consumer routers making the hosts game reachable as long as the host session is valid.
