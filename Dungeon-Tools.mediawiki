@@ -3,6 +3,7 @@ Dungeon Tools is a system building dungeon levels, as well as managing the synch
 == Purpose ==
 
 == Dungeon Objects ==
+Spawnpoint
 
 == The Editor Plugin ==
 
