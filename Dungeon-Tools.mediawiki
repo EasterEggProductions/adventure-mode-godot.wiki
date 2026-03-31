@@ -3,7 +3,9 @@ Dungeon Tools is a system building dungeon levels, as well as managing the synch
 == Purpose ==
 
 == Dungeon Objects ==
-Spawnpoint
+Spawnpoint3D: Defines a point in a scene where players will spawn in. This could be an initial entry point, or become a target for an Exit Zone.
+
+ExitZone3D: Defines a 3D area in a scene where players will transition from one scene to another. When an ExitZone3D is created, a target scene and Spawnpoint3D should be selected in the editor to set it up.
 
 == The Editor Plugin ==
 
