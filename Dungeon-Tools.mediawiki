@@ -20,7 +20,8 @@ The '''ObjectConnection''' resource stores all necessary data for a single cross
 * '''Affected Properties''': Dictionary that stores all properties and their changed values for when the dungeon object is triggered
 * '''Object Name''': The name of the remote dungeon object within the specified scene (This enum will be populated with all valid dungeon objects when the scene path is entered)
 
-Below is an example that shows a dungeon button controlling the '''open''' property of a dungeon door located within a separate scene.
+Below is an example that shows a dungeon button controlling the '''open''' property of a dungeon door located within a separate scene:
+
 <img width="608" height="471" alt="connections" src="https://github.com/user-attachments/assets/e159b075-56da-46fe-a4b9-48d0b604ba3e" />
 
 == Synchronization ==
