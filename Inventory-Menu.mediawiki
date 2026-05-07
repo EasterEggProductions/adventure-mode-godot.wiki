@@ -13,8 +13,7 @@ A tooltip is also displayed for how to drop an item, or move around the inventor
 == Editing the Item Descriptions ==
 In Godot, expand the Resources folder, and then expand the Inventory Items folder inside. Double clicking on the item tres file will bring up the Inspector tab for it. This is where the item's description can be edited, as one sees fit.
 
-<img width="380" height="471" alt="godot_resource_item1" src="https://github.com/user-attachments/assets/61a37f7a-209f-4154-8957-431520ebbd74" /> 
-<img width="303" height="471" alt="godot_resource_item1_inspector" src="https://github.com/user-attachments/assets/ab27ab76-57c8-46a2-bcae-d80aee22afa5" />
+<img width="380" height="471" alt="godot_resource_item1" src="https://github.com/user-attachments/assets/61a37f7a-209f-4154-8957-431520ebbd74" /> <img width="303" height="471" alt="godot_resource_item1_inspector" src="https://github.com/user-attachments/assets/ab27ab76-57c8-46a2-bcae-d80aee22afa5" />
 
 == Future Goals for the Inventory Menu ==
 * Some 2D art to spruce it up
