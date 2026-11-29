@@ -27,7 +27,7 @@ func move_thrall(thrall : Actor, delta : float):
 ```
 Here it caches the old velocity from the Actor, updates it based on the animations root motion, applies gravity, then uses the Actor's move_and_slide function to have it move about the world. 
 
-For another example, look at vmpk_glide.gd in whole, 
+For another example, look at mvpk_glide.gd in whole, 
 ```
 extends MovementPackage
 
